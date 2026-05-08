@@ -17,7 +17,7 @@ from pydantic import EmailStr
 from sqlalchemy import func
 from sqlmodel import Field, Session, SQLModel, select
 
-import database
+from . import database
 
 # Directorul backend/ și calea către fișierul JSON cu produse
 DIR_BAZA = Path(__file__).resolve().parent
