@@ -352,7 +352,7 @@ async def upload_imagine(fisier: UploadFile = File(...)) -> dict[str, str]:
 
 # --- Rute pagini frontend (URL-uri curate, fără .html) ---
 
-DIR_FRONTEND = DIR_BAZA.parent / "frontend"
+DIR_FRONTEND = DIR_BAZA.parent / "frontend" / "build"
 
 
 @app.get("/admin", include_in_schema=False)
@@ -370,9 +370,10 @@ def pagina_contact() -> FileResponse:
     return FileResponse(DIR_FRONTEND / "contact.html")
 
 
-@app.get("/product", include_in_schema=False)
-def pagina_detaliu_produs() -> FileResponse:
-    return FileResponse(DIR_FRONTEND / "product.html")
+@app.get("/product/{id_produs}", include_in_schema=False)
+def pagina_detaliu_produs_svelte(id_produs: str) -> FileResponse:
+    # SvelteKit SPA fallback pentru rute dinamice
+    return FileResponse(DIR_FRONTEND / "index.html")
 
 
 # --- Servire fișiere statice (frontend) ---
