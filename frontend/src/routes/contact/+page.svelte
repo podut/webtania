@@ -67,10 +67,15 @@
 
     <div class="formular-contact">
       {#if trimis}
-        <p style="color: #087f5b; font-weight: 500;">
-          Mesajul a fost trimis cu succes! Te vom contacta în cel mai scurt timp.
-        </p>
-        <button class="buton buton--mic" onclick={() => trimis = false}>Trimite alt mesaj</button>
+        <div class="succes-container">
+          <svg xmlns="http://www.w3.org/2000/svg" class="succes-pictograma" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <p class="succes-mesaj">
+            Mesajul a fost trimis cu succes! Te vom contacta în cel mai scurt timp.
+          </p>
+          <button class="buton buton--mic" onclick={() => trimis = false}>Trimite alt mesaj</button>
+        </div>
       {:else}
         <form onsubmit={handleSubmit}>
           <div class="form-grup">

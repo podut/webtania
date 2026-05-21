@@ -540,3 +540,29 @@ footer {
   cursor: pointer;
   transition: all 0.3s;
 }
+
+/* Success Message Contact */
+.succes-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 100%;
+  min-height: 400px;
+}
+
+.succes-pictograma {
+  width: 64px;
+  height: 64px;
+  stroke: #087f5b;
+  margin-bottom: 24px;
+}
+
+.succes-mesaj {
+  font-size: 18px;
+  font-weight: 500;
+  color: #087f5b;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
